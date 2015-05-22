@@ -27,3 +27,21 @@ Event Loops
 Questions  
 1. Who provides Event loops  
 2. Where is Web API code executed  
+  
+  
+`function foo() {`
+    `console.log("FOO");`
+`}`
+
+`function bar() {`
+    `console.log("BAR");`
+    `foo();`
+`}`
+
+`function helloWorld() {`
+    `console.log("Hello World;");`
+    `bar();`
+    `console.log("Hi");`
+`}`
+
+`helloWorld();`
