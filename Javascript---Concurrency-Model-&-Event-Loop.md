@@ -18,3 +18,12 @@ Event Loops
    Web APIs (or C++) - Browser (or Node)  
   
 5. [loupe](http://latentflip.com/loupe)  
+
+6. Render Queue priority over Callback queue
+
+7. Async loop example  
+
+
+Questions  
+1. Who provides Event loops  
+2. Where is Web API code executed  
