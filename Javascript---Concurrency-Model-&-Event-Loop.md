@@ -16,6 +16,7 @@ Event Loops
   
 4. Heap & Call stack - Javascript Engine  
    Web APIs (or C++) - Browser (or Node)  
+[Image](http://www.appsdev.is.ed.ac.uk/blog/wp-content/uploads/2015/03/Event-loop.png)  
   
 5. [loupe](http://latentflip.com/loupe)  
 
